@@ -115,7 +115,26 @@ Te trzy zasady działają w każdym narzędziu:
 2. **Napisz od nowa, czego naprawdę chcesz, i zacznij czystą rozmowę.** Stara ciągnie za sobą wszystkie poprzednie próby.
 3. **Uwagę, którą powtarzasz, zapisz raz**, w jednym miejscu, i wklejaj ją na początku. Szablon: [`templates/recurring-notes.md`](templates/recurring-notes.md).
 
-Z agentem dopisz jedno zdanie do jego instrukcji: [`templates/agent-instruction.md`](templates/agent-instruction.md).
+Szablon do skopiowania:
+
+```markdown
+## Co jest ważne
+- Przykład: odpowiadaj krótko, bez wstępów.
+
+## Czego nie ruszać
+- Przykład: nie zmieniaj nazw plików.
+
+## Błędy już raz zapłacone
+- Przykład: wynik sprawdzaj odczytem, nie zakładaj, że się udało.
+```
+
+Z agentem dopisz jedno zdanie do jego instrukcji, na przykład do pliku `CLAUDE.md` w katalogu projektu
+([`templates/agent-instruction.md`](templates/agent-instruction.md)):
+
+```markdown
+Po 5 edycjach tego samego pliku w jednej sesji zatrzymaj się. Opisz, co się powtarza,
+zaproponuj inne podejście i poczekaj na moją odpowiedź, zanim znowu zmienisz ten plik.
+```
 
 To zdanie jest tylko prośbą i agent może o nim zapomnieć. Kolejny krok to liczenie poza agentem, na przykład hookiem: małym
 skryptem, który Claude Code uruchamia przy każdym ruchu agenta. Jak to działa u mnie, pokazuję w filmie.

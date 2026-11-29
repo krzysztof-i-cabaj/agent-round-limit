@@ -115,7 +115,26 @@ These three rules work in any tool:
 2. **Write down from scratch what you really want, and start a clean conversation.** The old one drags all the earlier attempts along with it.
 3. **Write a recurring note down once**, in one place, and paste it at the start. Template: [`templates/recurring-notes.md`](templates/recurring-notes.md).
 
-With an agent, add one sentence to its instructions: [`templates/agent-instruction.md`](templates/agent-instruction.md).
+The template, ready to copy:
+
+```markdown
+## What matters
+- Example: keep answers short, no introductions.
+
+## What to leave alone
+- Example: do not change the file names.
+
+## Mistakes already paid for
+- Example: check the result by reading it back, not by assuming it worked.
+```
+
+With an agent, add one sentence to its instructions, for example to `CLAUDE.md` in your project folder
+([`templates/agent-instruction.md`](templates/agent-instruction.md)):
+
+```markdown
+After 5 edits of the same file in one session, stop. Describe what keeps going wrong,
+suggest a different approach, and wait for my answer before editing that file again.
+```
 
 That sentence is only a request, and an agent can forget it. Going further means counting outside the agent, for example with
 a hook: a small script that Claude Code runs on every move of the agent. The video shows how that works in my setup.
